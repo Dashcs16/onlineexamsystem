@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8f0fe;
+}
+
+.container {
+    width: 380px;
+    margin: 60px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(46, 106, 219);
+    font-size: 23px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
